@@ -1,6 +1,6 @@
 **English** · [Español](README.es.md)
 
-<h1 align="center">Broadcast Appliance Creadores</h1>
+<h1 align="center">OurShow</h1>
 
 <p align="center">
   <strong>Choose, test and go live.</strong><br>
@@ -14,10 +14,10 @@
 </p>
 
 <p align="center">
-  <img alt="The start screen: templates, saved work and the assistant" src="capturas/inicio.png" width="860">
+  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="capturas/en/trabajo.jpg" width="860">
 </p>
 
-A good stream should not start with an hour of setup. In Creadores you pick the kind of show, connect your camera
+A good stream should not start with an hour of setup. In OurShow you pick the kind of show, connect your camera
 and your channel, and the scenes are already there.
 
 ## What you can do
@@ -33,6 +33,10 @@ and your channel, and the scenes are already there.
 
 ## Start from a show, not from a blank screen
 
+<p align="center">
+  <img alt="The start screen: templates, saved work and the assistant" src="capturas/en/inicio.jpg" width="860">
+</p>
+
 | Template | When to use it |
 |---|---|
 | **Game** | Gameplay, camera and chat |
@@ -45,7 +49,7 @@ recording: prepare, channel, guests, live, finish.
 Four themes change the whole look with one click: Studio, Arcade, Light and Lava.
 
 <p align="center">
-  <img alt="The same start screen in another theme" src="capturas/temas.png" width="860">
+  <img alt="The same start screen in another theme" src="capturas/en/temas.jpg" width="860">
 </p>
 
 ## Try it
@@ -58,12 +62,12 @@ You need Windows 10 (1809) or later, 64-bit, or a Mac with Apple Silicon and mac
 With both repositories side by side:
 
 ```bash
-git clone https://github.com/broadcast-appliance/creadores.git
+git clone https://github.com/broadcast-appliance/ourshow.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../creadores/BASE)"
+git checkout "$(cat ../ourshow/BASE)"
 make deps
-make app VERSION_ARCHIVO=../creadores/version.json BUILD_DIR=build/creadores
+make app VERSION_ARCHIVO=../ourshow/version.json BUILD_DIR=build/ourshow
 ```
 
 These commands are for a Mac. The
@@ -79,7 +83,7 @@ need first and the steps for Windows.
 
 ## How it is made
 
-Creadores is an edition of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free live
+OurShow is an edition of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free live
 production studio. It runs on the same engine and shows only what this job needs. This repository holds the
 settings of the edition; the program's code, and the place to report problems or contribute, is the main
 repository. The files here are generated from it, so changes belong there.
