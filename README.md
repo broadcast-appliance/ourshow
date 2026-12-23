@@ -62,12 +62,12 @@ You need Windows 10 (1809) or later, 64-bit, or a Mac with Apple Silicon and mac
 With both repositories side by side:
 
 ```bash
-git clone https://github.com/broadcast-appliance/ourshow.git
+git clone https://github.com/broadcast-appliance/creadores.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../ourshow/BASE)"
+git checkout "$(cat ../creadores/BASE)"
 make deps
-make app VERSION_ARCHIVO=../ourshow/version.json BUILD_DIR=build/ourshow
+make app VERSION_ARCHIVO=../creadores/version.json BUILD_DIR=build/creadores
 ```
 
 These commands are for a Mac. The
