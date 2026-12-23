@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="capturas/en/trabajo.jpg" width="860">
+  <img alt="The start screen: templates, saved work and the assistant" src="docs/screenshots/en/start.jpg" width="860">
 </p>
 
 A good stream should not start with an hour of setup. In OurShow you pick the kind of show, connect your camera
@@ -31,11 +31,11 @@ and your channel, and the scenes are already there.
 - **Ask for what you need in plain words.** "Set up the next episode just like the last one", "Write the title".
   The built-in assistant does it.
 
-## Start from a show, not from a blank screen
-
 <p align="center">
-  <img alt="The start screen: templates, saved work and the assistant" src="capturas/en/inicio.jpg" width="860">
+  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="docs/screenshots/en/work.jpg" width="860">
 </p>
+
+## Start from a show, not from a blank screen
 
 | Template | When to use it |
 |---|---|
@@ -49,7 +49,7 @@ recording: prepare, channel, guests, live, finish.
 Four themes change the whole look with one click: Studio, Arcade, Light and Lava.
 
 <p align="center">
-  <img alt="The same start screen in another theme" src="capturas/en/temas.jpg" width="860">
+  <img alt="The same start screen in another theme" src="docs/screenshots/en/themes.jpg" width="860">
 </p>
 
 ## Try it

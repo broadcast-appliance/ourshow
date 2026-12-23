@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="capturas/trabajo.jpg" width="860">
+  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="docs/screenshots/es/start.jpg" width="860">
 </p>
 
 Un buen vivo no tendría que empezar con una hora de configuración. En OurShow elegís qué programa vas a hacer,
@@ -31,11 +31,11 @@ conectás la cámara y tu canal, y las escenas ya están.
 - **Pedir lo que necesitás con tus palabras.** «Armá el próximo capítulo igual que el último», «Escribí el
   título». El asistente incluido lo hace.
 
-## Arrancá con un programa armado, no con una pantalla vacía
-
 <p align="center">
-  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="capturas/inicio.jpg" width="860">
+  <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="docs/screenshots/es/work.jpg" width="860">
 </p>
+
+## Arrancá con un programa armado, no con una pantalla vacía
 
 | Plantilla | Para cuándo |
 |---|---|
@@ -49,7 +49,7 @@ la grabación: preparar, canal, invitados, en vivo y terminar.
 Cuatro temas cambian todo el aspecto con un clic: Estudio, Arcade, Claro y Lava.
 
 <p align="center">
-  <img alt="La misma pantalla de inicio con otro tema" src="capturas/temas.jpg" width="860">
+  <img alt="La misma pantalla de inicio con otro tema" src="docs/screenshots/es/themes.jpg" width="860">
 </p>
 
 ## Probalo
