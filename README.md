@@ -1,41 +1,89 @@
-# Broadcast Appliance Creadores
+**English** · [Español](README.es.md)
 
-La ventana de quien transmite juegos o graba un podcast.
+<h1 align="center">Broadcast Appliance Creadores</h1>
 
-![Al abrir: elegís una plantilla o seguís con lo guardado.](capturas/inicio.png)
+<p align="center">
+  <strong>Choose, test and go live.</strong><br>
+  Your game, your camera, your guests and your chat in one window, for streams and podcasts.
+</p>
 
-*Al abrir: elegís una plantilla o seguís con lo guardado.*
+<p align="center">
+  <img alt="Status: beta" src="https://img.shields.io/badge/status-beta-orange">
+  <img alt="Windows and macOS" src="https://img.shields.io/badge/Windows%20%C2%B7%20macOS-1d56c9">
+  <a href="LICENSE"><img alt="License: GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-2ea44f"></a>
+</p>
 
-![Trabajando: lo que se ve y lo propio del oficio, en una pantalla.](capturas/trabajo.png)
+<p align="center">
+  <img alt="The start screen: templates, saved work and the assistant" src="capturas/inicio.png" width="860">
+</p>
 
-*Trabajando: lo que se ve y lo propio del oficio, en una pantalla.*
+A good stream should not start with an hour of setup. In Creadores you pick the kind of show, connect your camera
+and your channel, and the scenes are already there.
 
-![Los temas: se cambian con un toque.](capturas/temas.png)
+## What you can do
 
-*Los temas: se cambian con un toque.*
+- **Switch scenes with one click.** The game, the chat, a break, the closing. Each one is a thumbnail, so you
+  know what is about to go out.
+- **Replay the last play.** One button brings the moment back while everyone is still talking about it.
+- **Read the chat next to the picture.** Connect your channel and feature a message on screen.
+- **Bring in guests with a link.** They join from their browser with camera and microphone. They install nothing.
+- **Go out to YouTube, Twitch or Facebook.** And keep the recording on your computer.
+- **Ask for what you need in plain words.** "Set up the next episode just like the last one", "Write the title".
+  The built-in assistant does it.
 
-Es una versión de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance): el mismo motor,
-con una ventana hecha para ese trabajo y solo lo que hace falta. Trae las plantillas de:
+## Start from a show, not from a blank screen
 
-- Transmisión de juegos (streamer)
-- Entrevista o podcast
-- Charla con el chat
-
-Temas para elegir con un toque: Estudio, Arcade, Claro y Lava.
-
-Trae un asistente al que se le pide en palabras. La primera vez se elige con qué anda: Claude o
-Antigravity con la cuenta de cada persona o, en «Avanzado», OpenCode o una clave de API.
-
-## Este repositorio
-
-No tiene el código del programa: dice cómo se arma esta versión. Lo genera `tools/derivados.py` del
-repositorio base a partir de `versiones/creadores/`, así que **los cambios se hacen allá**: lo que se
-edite acá se pisa.
-
-| Archivo | Qué es |
+| Template | When to use it |
 |---|---|
-| `version.json` | el nombre, la ventana, qué módulos no trae y qué plantillas ofrece |
-| `BASE` | con qué versión de la base se compila; se actualiza sola cuando sale una nueva y pasa las pruebas |
-| `.github/workflows/compilar.yml` | compila y prueba para Windows y Linux; publicar es a mano |
+| **Game** | Gameplay, camera and chat |
+| **Podcast with a guest** | A conversation with good audio, and video for social media |
+| **Chatting with viewers** | You and the messages |
 
-Software libre, GPL-3.0, como la base.
+Your shows appear on the start screen, ready for the next episode. Five steps take you from the camera to the
+recording: prepare, channel, guests, live, finish.
+
+Four themes change the whole look with one click: Studio, Arcade, Light and Lava.
+
+<p align="center">
+  <img alt="The same start screen in another theme" src="capturas/temas.png" width="860">
+</p>
+
+## Try it
+
+> [!NOTE]
+> There is no installer to download yet. The first one will appear under **Releases** in this repository.
+> Until then, you can build it from source.
+
+You need Windows 10 (1809) or later, 64-bit, or a Mac with Apple Silicon and macOS 13.3 or later.
+With both repositories side by side:
+
+```bash
+git clone https://github.com/broadcast-appliance/creadores.git
+git clone https://github.com/blairq/broadcast-appliance.git
+cd broadcast-appliance
+git checkout "$(cat ../creadores/BASE)"
+make deps
+make app VERSION_ARCHIVO=../creadores/version.json BUILD_DIR=build/creadores
+```
+
+These commands are for a Mac. The
+[build guide](https://github.com/blairq/broadcast-appliance/blob/master/docs/en/building.md) lists the tools you
+need first and the steps for Windows.
+
+## Good to know
+
+- **The interface comes in English and Spanish.** You can write to the assistant in your own language.
+- **The assistant uses an account of yours:** Claude or Google Antigravity, or, under "Advanced", OpenCode or
+  an API key. Everything else works without it.
+- **This is a beta.** Rehearse with your own equipment and connection before anything important.
+
+## How it is made
+
+Creadores is an edition of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free live
+production studio. It runs on the same engine and shows only what this job needs. This repository holds the
+settings of the edition; the program's code, and the place to report problems or contribute, is the main
+repository. The files here are generated from it, so changes belong there.
+
+## License
+
+Free software under the [GPL-3.0](LICENSE).
