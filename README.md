@@ -24,10 +24,24 @@ and your channel, and the scenes are already there.
 
 - **Switch scenes with one click.** The game, the chat, a break, the closing. Each one is a thumbnail, so you
   know what is about to go out.
-- **Replay the last play.** One button brings the moment back while everyone is still talking about it.
-- **Read the chat next to the picture.** Connect your channel and feature a message on screen.
+- **Replay the last play.** One button brings the moment back and then returns to the scene by itself.
+- **Cover everything with one tap.** "Privacy" cuts picture and sound at once. "Break" puts the break scene on and
+  closes the microphone.
+- **Run everything without letting go of the game.** Mark, close the microphone, take a break, replay, cover up and
+  change scene each have a key, and it works with the game in front. Or use your phone as a control surface.
+- **Go out with a delay.** 5, 15 or 30 seconds: nobody uses the stream to beat you, and if you cover up in time,
+  whatever has not gone out yet is erased.
+- **Let the chat decide.** Votes and raffles adding up YouTube and Twitch. The result shows in the scene and on your
+  page, and you read the winning name before anyone else.
+- **Read the chats together.** YouTube and Twitch messages in a single list, next to the picture. Answer both at once
+  and feature one on screen.
 - **Bring in guests with a link.** They join from their browser with camera and microphone. They install nothing.
-- **Go out to YouTube, Twitch or Facebook.** And keep the recording on your computer.
+- **Go out on YouTube and Twitch at once.** With a single title. If one platform drops, it tells you which and the other
+  carries on. The recording stays on your computer.
+- **Finish with the clips made.** Mark the good parts as they happen and at the end you have a vertical video of each
+  moment, with the camera on top and the game below.
+- **Have the chapters written.** They come from the topics you went through.
+- **Give your channel a page.** The countdown, the live show, the best of the night and when the next one is.
 - **Ask for what you need in plain words.** "Set up the next episode just like the last one", "Write the title".
   The built-in assistant does it.
 
